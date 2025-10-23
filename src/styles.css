@@ -1,0 +1,87 @@
+/* General page styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom right, #6a11cb, #2575fc);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Dashboard card */
+.dashboard-card {
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Headings */
+.dashboard-card h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+/* Paragraphs */
+.dashboard-card p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+/* Button styling */
+.dashboard-card button {
+  padding: 10px 20px;
+  background-color: white;
+  color: #6a11cb;
+  font-weight: bold;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dashboard-card button:hover {
+  background-color: #f0f0f0;
+}
+
+/* Journal form */
+.journal-form textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  resize: none;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.journal-form button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background-color: white;
+  color: #6a11cb;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.journal-form button:hover {
+  background-color: #f0f0f0;
+}
+
+/* Chart container */
+.chart-container {
+  margin-top: 25px;
+  background-color: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 15px;
+}
